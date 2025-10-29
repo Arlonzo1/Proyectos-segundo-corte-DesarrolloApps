@@ -1,0 +1,21 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons>
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>To-do</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-input placeholder="Nueva Tarea" [(ngModel)]="actividad"></ion-input>
+  <ion-button color="secondary" expand="full" (click)="agregarActividad()">Añadir</ion-button>
+
+  <ion-list>
+    <ion-item *ngFor="let item of listadoActividades">
+      <ion-checkbox></ion-checkbox>
+      <ion-label>{{ item }}</ion-label>
+    </ion-item>
+  </ion-list>
+
+</ion-content>

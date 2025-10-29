@@ -1,0 +1,52 @@
+# --- IGNORAR ARCHIVOS GENERADOS POR LOS PROYECTOS IONIC ---
+
+# Dependencias de Node.js
+miApp/node_modules/
+toDo/node_modules/
+tiendaIonic/node_modules/
+
+# Carpetas de compilación
+miApp/www/
+toDo/www/
+tiendaIonic/www/
+
+# Archivos temporales de compilación de Angular/Ionic
+miApp/.angular/
+toDo/.angular/
+tiendaIonic/.angular/
+
+miApp/.sourcemaps/
+toDo/.sourcemaps/
+tiendaIonic/.sourcemaps/
+
+# Cachés
+miApp/.cache/
+toDo/.cache/
+tiendaIonic/.cache/
+
+# Archivos de entorno (con posibles credenciales)
+miApp/.env
+toDo/.env
+tiendaIonic/.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+miApp/npm-debug.log*
+toDo/npm-debug.log*
+tiendaIonic/npm-debug.log*
+
+# Configuración del editor
+.vscode/
+.idea/
+
+# Archivos generados por Capacitor o Cordova
+miApp/android/
+toDo/android/
+tiendaIonic/android/
+
+miApp/ios/
+toDo/ios/
+tiendaIonic/ios/

@@ -1,0 +1,7 @@
+{
+  "name": "tiendaIonic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
